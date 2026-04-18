@@ -164,6 +164,18 @@
   }
 }
 @layer utilities {
+  .relative {
+    position: relative;
+  }
+  .top-\[100px\] {
+    top: 100px;
+  }
+  .top-\[130px\] {
+    top: 130px;
+  }
+  .top-\[150px\] {
+    top: 150px;
+  }
   .m-auto {
     margin: auto;
   }
@@ -187,6 +199,12 @@
   }
   .mt-\[60px\] {
     margin-top: 60px;
+  }
+  .mt-\[100px\] {
+    margin-top: 100px;
+  }
+  .mt-\[350px\] {
+    margin-top: 350px;
   }
   .flex {
     display: flex;
@@ -227,8 +245,14 @@
   .w-\[245px\] {
     width: 245px;
   }
+  .w-\[255px\] {
+    width: 255px;
+  }
   .w-\[260px\] {
     width: 260px;
+  }
+  .w-\[269px\] {
+    width: 269px;
   }
   .w-\[270px\] {
     width: 270px;
@@ -248,11 +272,17 @@
   .w-\[330px\] {
     width: 330px;
   }
+  .w-\[331px\] {
+    width: 331px;
+  }
   .max-w-\[1150px\] {
     max-width: 1150px;
   }
   .border-collapse {
     border-collapse: collapse;
+  }
+  .transform {
+    transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
   }
   .resize {
     resize: both;
@@ -271,6 +301,15 @@
   }
   .gap-\[0px\] {
     gap: 0px;
+  }
+  .gap-\[6px\] {
+    gap: 6px;
+  }
+  .gap-\[8px\] {
+    gap: 8px;
+  }
+  .gap-\[10px\] {
+    gap: 10px;
   }
   .gap-\[15px\] {
     gap: 15px;
@@ -330,8 +369,20 @@
   .p-\[40x\] {
     padding: 40x;
   }
+  .pt-\[0px\] {
+    padding-top: 0px;
+  }
+  .pt-\[10px\] {
+    padding-top: 10px;
+  }
   .pt-\[50px\] {
     padding-top: 50px;
+  }
+  .pt-\[100px\] {
+    padding-top: 100px;
+  }
+  .pt-\[1000px\] {
+    padding-top: 1000px;
   }
   .pb-\[70px\] {
     padding-bottom: 70px;
@@ -356,6 +407,9 @@
   }
   .text-\[32px\] {
     font-size: 32px;
+  }
+  .text-\[46px\] {
+    font-size: 46px;
   }
   .text-\[50px\] {
     font-size: 50px;
@@ -432,6 +486,16 @@
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
   }
+  .lg\:relative {
+    @media (width >= 64rem) {
+      position: relative;
+    }
+  }
+  .lg\:m-auto {
+    @media (width >= 64rem) {
+      margin: auto;
+    }
+  }
   .lg\:mt-0 {
     @media (width >= 64rem) {
       margin-top: calc(var(--spacing) * 0);
@@ -447,9 +511,29 @@
       margin-top: 30px;
     }
   }
+  .lg\:mt-\[50px\] {
+    @media (width >= 64rem) {
+      margin-top: 50px;
+    }
+  }
+  .lg\:mt-\[60px\] {
+    @media (width >= 64rem) {
+      margin-top: 60px;
+    }
+  }
   .lg\:mt-\[100px\] {
     @media (width >= 64rem) {
       margin-top: 100px;
+    }
+  }
+  .lg\:mt-\[160px\] {
+    @media (width >= 64rem) {
+      margin-top: 160px;
+    }
+  }
+  .lg\:mt-\[360px\] {
+    @media (width >= 64rem) {
+      margin-top: 360px;
     }
   }
   .lg\:block {
@@ -540,6 +624,16 @@
   .lg\:w-\[482px\] {
     @media (width >= 64rem) {
       width: 482px;
+    }
+  }
+  .lg\:w-\[1008px\] {
+    @media (width >= 64rem) {
+      width: 1008px;
+    }
+  }
+  .lg\:w-\[1508px\] {
+    @media (width >= 64rem) {
+      width: 1508px;
     }
   }
   .lg\:flex-col {
@@ -637,6 +731,11 @@
       font-size: 2px;
     }
   }
+  .lg\:text-\[4px\] {
+    @media (width >= 64rem) {
+      font-size: 4px;
+    }
+  }
   .lg\:text-\[23px\] {
     @media (width >= 64rem) {
       font-size: 23px;
@@ -645,6 +744,26 @@
   .lg\:text-\[24px\] {
     @media (width >= 64rem) {
       font-size: 24px;
+    }
+  }
+  .lg\:text-\[40px\] {
+    @media (width >= 64rem) {
+      font-size: 40px;
+    }
+  }
+  .lg\:text-\[42px\] {
+    @media (width >= 64rem) {
+      font-size: 42px;
+    }
+  }
+  .lg\:text-\[43px\] {
+    @media (width >= 64rem) {
+      font-size: 43px;
+    }
+  }
+  .lg\:text-\[44px\] {
+    @media (width >= 64rem) {
+      font-size: 44px;
     }
   }
   .lg\:text-\[46px\] {
@@ -672,6 +791,26 @@
       color: white;
     }
   }
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
 }
 @property --tw-border-style {
   syntax: "*";
@@ -755,6 +894,11 @@
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
       --tw-border-style: solid;
       --tw-font-weight: initial;
       --tw-shadow: 0 0 #0000;
